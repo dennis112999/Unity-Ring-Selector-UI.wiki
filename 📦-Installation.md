@@ -18,5 +18,5 @@
 - Assign RingElement prefabs in the Unity Inspector.  
 
 ---
-
-[🚀 Getting Started](https://github.com/dennis112999/Unity-Ring-Selector-UI/wiki/%F0%9F%9A%80-Getting-Started) | 
+[Home](https://github.com/dennis112999/Unity-Ring-Selector-UI/wiki) | 
+[🚀 Getting Started](https://github.com/dennis112999/Unity-Ring-Selector-UI/wiki/%F0%9F%9A%80-Getting-Started)
