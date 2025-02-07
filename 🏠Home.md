@@ -1,4 +1,4 @@
-# Unity RingSelectorUI
+# Unity-RingSelectorUI
 
 ![Unity](https://img.shields.io/badge/Unity-2021.3%2B-orange)
 
