@@ -42,5 +42,5 @@ If you prefer to set it up manually, follow these steps:
 - To debug click issues, enable Debug.Log() in OnRotationCompleted().  
 
 ---
-[🏠 Home](https://github.com/dennis112999/Unity-Ring-Selector-UI/wiki/%F0%9F%8F%A0Home) | 
+[🏠 Home](https://github.com/dennis112999/Unity-Ring-Selector-UI/wiki) | 
 [📦 Installation](https://github.com/dennis112999/Unity-Ring-Selector-UI/wiki/%F0%9F%93%A6-Installation)
